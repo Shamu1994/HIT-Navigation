@@ -1,0 +1,6 @@
+{
+  "name": "StaySmart Student Accommodation",
+  "description": "A high-fidelity student accommodation applet matching user preferences (affordability, distance, safety) using dynamic rating models, listing browsers, instant landlord message channels, and secure rent checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
